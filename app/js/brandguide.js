@@ -76,7 +76,7 @@ export function brandMd(state, D) {
 ${D.keywords.length ? D.keywords.map((k, i) => `${i + 1}. ${k}`).join('\n') : TODO}
 - 這三個詞給人的顏色與感覺：${v(D.feeling)}
 
-- 自己圈選、最像我的 6 個詞：${list(D.selfWords)}
+- 自己圈選、最像我的詞：${list(D.selfWords)}
 
 ## 4. 語氣規則
 - 語氣：${D.tone}

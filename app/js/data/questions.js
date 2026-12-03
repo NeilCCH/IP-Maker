@@ -29,13 +29,13 @@ export const ALL_WORDS = WORD_GROUPS.flatMap((g) => g.words);
 export const QUESTIONS = [
   // ---------- 認識自己 ----------
   {
-    id: 'selfWords', type: 'words', max: 6, section: '認識自己', short: '像我的詞',
+    id: 'selfWords', type: 'words', max: 12, section: '認識自己', short: '像我的詞',
     title: '哪些詞最像你？',
-    hint: '憑直覺選 6 個。不用想太久，選你覺得「這就是我」的詞。',
+    hint: '憑直覺圈選，最多 12 個。不用想太久，選你覺得「這就是我」的詞。',
   },
   {
     id: 'keywords', type: 'keywords', max: 3, section: '認識自己', short: '品牌關鍵字',
-    title: '從這 6 個詞裡，選出 3 個品牌關鍵字',
+    title: '從你圈的詞裡，選出 3 個品牌關鍵字',
     hint: '選你最希望客戶記住的 3 個。之後的語氣、配色和命名都會參考它們。',
   },
   // ---------- 我服務誰 ----------
@@ -179,7 +179,7 @@ export function selectionLabel(q) {
   if (q.type === 'single' || q.type === 'photo' || q.type === 'display') return '單選';
   if (q.type === 'palette') return '單選・可自訂色碼';
   if (q.type === 'order') return '多選・依點選順序排列';
-  if (q.type === 'words') return `圈 ${q.max} 個`;
+  if (q.type === 'words') return `最多圈 ${q.max} 個`;
   if (q.type === 'keywords') return `選 ${q.max} 個關鍵字`;
   if (q.type === 'multi') return q.max >= q.options.length - 1 ? '可複選' : `多選・最多 ${q.max} 項`;
   if (q.type === 'name') return '輸入或選擇提案';
